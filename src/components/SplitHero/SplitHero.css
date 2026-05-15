@@ -1,0 +1,119 @@
+.face-container {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.img-base {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.top-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.img-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    max-width: none;
+}
+
+.handle {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 4px;
+    height: 100%;
+    background: white;
+    z-index: 3;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+/* Labels */
+.side-label {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%) translateX(0px);
+    z-index: 10;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.label-text {
+    font-family: Arial, sans-serif;
+    font-size: clamp(20px, 3vw, 36px);
+    font-weight: 700;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.label-line {
+    width: 40px;
+    height: 2px;
+    border-radius: 1px;
+}
+
+.label-backend {
+    left: 100px;
+}
+.label-backend .label-text { color: #a78bfa; }
+.label-backend .label-line  { background: #a78bfa; }
+
+.label-frontend {
+    right: 100px;
+}
+.label-frontend .label-text { color: #34d399; }
+.label-frontend .label-line  { background: #34d399; }
+
+/* Iconos */
+.icons-row {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.icon-chip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.icon-img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    display: block;
+}
+
+.icon-name {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    opacity: 0.75;
+    color: white;
+}
